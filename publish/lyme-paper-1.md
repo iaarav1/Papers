@@ -168,7 +168,7 @@ Thank you to my mom, [Deepthi Rao Coppisetty](https://www.linkedin.com/in/cdeept
 - **Zoonotic**: A disease that spreads from animals to humans. [NIH Source](https://www.niaid.nih.gov/diseases-conditions/zoonotic-diseases)
 - **Physiology** (body systems): How a disease affects the body’s systems (like your brain, nerves, or joints). [NIH Lyme Disease](https://www.niaid.nih.gov/diseases-conditions/lyme-disease)
 - **Inflammation**: When your body reacts to infection or injury and the area gets red or swollen. [NIAMS Inflammation](https://www.niehs.nih.gov/health/topics/conditions/inflammation)
-- **Tick life stages**: Ticks grow from larvae to nymphs and then to adults. Ticks usually spread Lyme disease to people when they are nymphs. [CDC Tick Life Cycle](https://www.cdc.gov/ticks/about/tick-life-cycle.html)
+- **Tick life stages**: Ticks grow from larvae to nymphs and then to adults. Ticks usually spread Lyme disease to people when they are nymphs. [LSU AgCenter Tick Life Cycle](https://www.lsuagcenter.com/articles/page1776173280639)
 - ***Borrelia burgdorferi***: The bacteria responsible for Lyme disease.
 
 **Sources**: Centers for Disease Control and Prevention (CDC), Wisconsin Department of Health Services, National Institutes of Health (NIH), Environmental Protection Agency (EPA), National Oceanic and Atmospheric Administration (NOAA), and other public health sources.
